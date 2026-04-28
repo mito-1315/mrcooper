@@ -1,0 +1,39 @@
+{
+  "employees": [
+	{
+	  "name": "Singam",
+	  "id": 200000,
+	  "role": "sde",
+	  "grossSalary": 200000,
+	  "isInsured": true,
+	  "tdsPercentage": 8,
+	  "joinDate": "2023-03-19",
+	  "bonusAmount": 2000,
+	  "hasBonus": false
+	},
+	{
+	  "name": "Mithesh",
+	  "id": 2090,
+	  "role": "HR",
+	  "grossSalary": 30000,
+	  "isInsured": true,
+	  "tdsPercentage": 2,
+	  "joinDate": "2010-10-10",
+	  "bonusAmount": 10000,
+	  "bankAccountNumber": "90897867564534",
+	  "bankAccountName": "Mithesh"
+	},
+	{
+	  "name": "Mokesh",
+	  "id": 2988,
+	  "role": "Finance Officer",
+	  "grossSalary": 80000,
+	  "isInsured": true,
+	  "tdsPercentage": 9,
+	  "joinDate": "2010-10-10",
+	  "bonusAmount": 1000,
+	  "bankAccountNumber": "78897867564534",
+	  "bankAccountName": "Mokesh"
+	}
+  ]
+}
